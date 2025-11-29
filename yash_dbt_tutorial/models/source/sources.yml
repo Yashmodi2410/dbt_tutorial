@@ -15,3 +15,8 @@ sources:
 
       - name: dim_store
 
+  - name: bronze_source
+    database: dbt_tutorial_dev
+    schema: bronze
+    tables:
+      - name: item
