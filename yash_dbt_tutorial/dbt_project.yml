@@ -35,3 +35,17 @@ models:
 
     bronze:
       +materialized: table
+      schema: bronze
+    
+    silver:
+      +materialized: table
+      schema: silver  
+
+    gold:
+      +materialized: table
+      schema: gold
+
+# Configuring seeds
+seeds:
+  yash_dbt_tutorial:
+    +schema: bronze
